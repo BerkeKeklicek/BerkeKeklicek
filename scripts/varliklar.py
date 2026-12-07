@@ -22,7 +22,7 @@ NEOFETCH = [
     ("Konum", "Afyonkarahisar, Türkiye"),
     ("Odak", "Flutter · Türkçe NLP · Gerçek zamanlı AI"),
     ("Deneyim", "Teklif Bilişim · Flutter stajı"),
-    ("Diller", "Türkçe · İngilizce · Almanca"),
+    ("Diller", "Türkçe · İngilizce"),
     ("Uptime", "2023'ten beri kod yazıyor"),
     ("Durum", "Staj & junior rollere açık"),
 ]

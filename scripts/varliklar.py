@@ -22,7 +22,6 @@ NEOFETCH = [
     ("Konum", "Afyonkarahisar, Türkiye"),
     ("Odak", "Flutter · Türkçe NLP · Gerçek zamanlı AI"),
     ("Deneyim", "Teklif Bilişim · Flutter stajı"),
-    ("Diller", "Türkçe · İngilizce"),
     ("Uptime", "2023'ten beri kod yazıyor"),
     ("Durum", "Staj & junior rollere açık"),
 ]
@@ -127,7 +126,7 @@ LETTERS = {
 
 
 def hero():
-    W, H = 840, 384
+    W, H = 840, 360
     b = window(W, H, "berke@keklicek: ~")
     b += at(.2, f'<text x="28" y="62" class="m" font-size="15">{PROMPT.format(d="~")}neofetch</text>')
     # piksel logo
